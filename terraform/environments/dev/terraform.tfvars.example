@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars locally (never commit the copy) or export as TF_VAR_*.
+# compartment_ocid        = "ocid1.compartment.oc1..example"
+# namespace               = "example-namespace"
+# alert_email             = "you@example.com"
+# auditor_function_ocid   = "ocid1.fnfunc.oc1..example"
+# archive_after_days      = 30
